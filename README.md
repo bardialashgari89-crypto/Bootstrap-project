@@ -1,25 +1,21 @@
-# My Shop Website
+# My Website
 
-A responsive e-commerce website built with HTML and CSS
+A website built with HTML, CSS, and Bootstrap.
 
 ## About the Project
 
-This is the first website project created by students under the guidance and supervision of Mohammadresa Vosooghi.
+This project is a website created by students using Bootstrap, under the guidance and supervision of Mohammad Reza Vosoughi.
 
 ## Project Features
 
 - Responsive Design(Desktop,Tablet, Mobile)
-- Description and Blog Section
-- Sign Up & Login Pages
-- Includes a footer section
-- Search Bar
-- Multi-device Support (Desktop,Tablet, Mobile)
 
 ## Technologies Used
 
 ﻿﻿- HTML5
 ﻿﻿- CSS3
 ﻿﻿- Responsive Design
+- boot strap
 
 ## Instructor
 
@@ -30,5 +26,8 @@ This is the first website project created by students under the guidance and sup
 ## Students
 
 - [Student Name Bardia Lashgari]
+
+  
+
 
   
